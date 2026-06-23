@@ -1,0 +1,6 @@
+
+
+Name: Howard Fletcher
+Live URL: https://codd.cs.gsu.edu/~hfletcher8/wp/hw/hw1/index.html
+GitHub: https://github.com/johndoe/web-hw1 
+Notes: All requirements completed and validated.
